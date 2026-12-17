@@ -17,7 +17,7 @@ body {
 
 /* Tropical Island Hero Section with Background Image */
 .island-hero {
-  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Old_San_Juan_aerial_view.jpg");
+  background-image: url("Old_San_Juan_aerial_view.jpg");
   background-size: cover;
   background-position: center;
   color: #ffffff;
