@@ -1,13 +1,12 @@
-// 1. Tabbed Research Explorer Logic
-### 2. Updated `script.js`
-*(Includes automatic image loading for the three Wikimedia Commons photos so copy-pasting never strips the URLs, plus bright neon feedback colors for your dark theme)*
-
-```javascript
-// 0. Load Wikimedia Commons Photos Safely
+// 0. Load Wikimedia Commons Photos Safely (won't crash if an ID is missing)
 const commonsBase = ["https://commons.", "wikimedia.org/wiki/", "Special:FilePath/"].join("");
-document.getElementById("nasaImg").src = commonsBase + "Power_outage_in_Puerto_Rico_after_Hurricane_Maria.png";
-document.getElementById("sanJuanImg").src = commonsBase + "Puerto_Rico_after_Hurricane_Maria_(36562046253).jpg";
-document.getElementById("mayaguezImg").src = commonsBase + "Hurricane_Maria_damages_in_El_Man%C3%AD,_Sabanetas,_Mayag%C3%BCez,_Puerto_Rico.jpg";
+const nasaImg = document.getElementById("nasaImg");
+const sanJuanImg = document.getElementById("sanJuanImg");
+const mayaguezImg = document.getElementById("mayaguezImg");
+
+if (nasaImg) nasaImg.src = commonsBase + "Power_outage_in_Puerto_Rico_after_Hurricane_Maria.png";
+if (sanJuanImg) sanJuanImg.src = commonsBase + "Puerto_Rico_after_Hurricane_Maria_(36562046253).jpg";
+if (mayaguezImg) mayaguezImg.src = commonsBase + "Hurricane_Maria_damages_in_El_Man%C3%AD,_Sabanetas,_Mayag%C3%BCez,_Puerto_Rico.jpg";
 
 // 1. Tabbed Research Explorer Logic
 const tabButtons = document.querySelectorAll(".tab-btn");
@@ -20,7 +19,8 @@ tabButtons.forEach((button) => {
 
     button.classList.add("active");
     const targetId = button.getAttribute("data-tab");
-    document.getElementById(targetId).classList.add("active");
+    const targetEl = document.getElementById(targetId);
+    if (targetEl) targetEl.classList.add("active");
   });
 });
 
@@ -47,14 +47,16 @@ const stages = {
   }
 };
 
-impactSlider.addEventListener("input", () => {
-  const val = impactSlider.value;
-  sliderLabel.textContent = stages[val].label;
-  scenarioBox.innerHTML = `
-    <h4>${stages[val].title}</h4>
-    <p>${stages[val].text}</p>
-  `;
-});
+if (impactSlider) {
+  impactSlider.addEventListener("input", () => {
+    const val = impactSlider.value;
+    sliderLabel.textContent = stages[val].label;
+    scenarioBox.innerHTML = `
+      <h4>${stages[val].title}</h4>
+      <p>${stages[val].text}</p>
+    `;
+  });
+}
 
 // 3. Interactive Knowledge Check Logic
 const quizButtons = document.querySelectorAll(".quiz-btn");
@@ -72,3 +74,4 @@ quizButtons.forEach((btn) => {
     }
   });
 });
+
