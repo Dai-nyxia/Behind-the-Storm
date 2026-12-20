@@ -10,7 +10,6 @@ html {
 }
 
 body {
-  /* Deep Vieques midnight bay & tropical twilight backdrop */
   background: 
     radial-gradient(circle at 18% 25%, rgba(0, 245, 212, 0.12) 0%, transparent 45%),
     radial-gradient(circle at 82% 70%, rgba(255, 90, 54, 0.12) 0%, transparent 45%),
@@ -19,14 +18,13 @@ body {
   line-height: 1.65;
 }
 
-/* Old San Juan Hero with Sunset & Caribbean Twilight Overlay */
 .island-hero {
   background-image: url("Old_San_Juan_aerial_view.jpg");
   background-size: cover;
   background-position: center;
   color: #ffffff;
   text-align: center;
-  border-bottom: 3px solid #ff5a36; /* Sunset Coral */
+  border-bottom: 3px solid #ff5a36;
   box-shadow: 0 10px 35px rgba(0, 0, 0, 0.75);
 }
 
@@ -77,7 +75,6 @@ body {
 
 .cta-btn {
   display: inline-block;
-  /* Glowing Flor de Maga / Old San Juan Sunset button */
   background: linear-gradient(90deg, #ff5a36 0%, #e02f2f 100%);
   color: #ffffff;
   text-decoration: none;
@@ -98,7 +95,6 @@ body {
   box-shadow: 0 0 28px rgba(255, 90, 54, 0.75);
 }
 
-/* Main Container & Dark Tropical Glass Cards */
 .container {
   max-width: 920px;
   margin: -42px auto 50px;
@@ -113,7 +109,7 @@ body {
   background: rgba(9, 27, 38, 0.92);
   backdrop-filter: blur(12px);
   border: 1px solid rgba(0, 245, 212, 0.22);
-  border-top: 4px solid #00f5d4; /* Bioluminescent Mosquito Bay Cyan */
+  border-top: 4px solid #00f5d4;
   border-radius: 18px;
   padding: 32px;
   box-shadow: 
@@ -122,12 +118,12 @@ body {
 }
 
 .personal-card {
-  border-top-color: #f4b942; /* El Morro Sandstone Gold */
+  border-top-color: #f4b942;
   border-color: rgba(244, 185, 66, 0.25);
 }
 
 .summary-card {
-  border-top-color: #ff5a36; /* Sunset Coral */
+  border-top-color: #ff5a36;
   border-color: rgba(255, 90, 54, 0.25);
 }
 
@@ -145,7 +141,6 @@ h2 {
   font-size: 0.96rem;
 }
 
-/* Personal Connection Layout */
 .personal-grid {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
@@ -181,7 +176,6 @@ figcaption {
   margin-top: 8px;
 }
 
-/* Interactive Tabs */
 .tab-buttons {
   display: flex;
   flex-wrap: wrap;
@@ -244,7 +238,6 @@ figcaption {
   align-items: center;
 }
 
-/* Photo Gallery Grid */
 .gallery-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -255,7 +248,6 @@ figcaption {
   height: 220px;
 }
 
-/* Interactive Slider */
 .slider-container {
   margin: 18px 0;
 }
@@ -288,7 +280,6 @@ input[type="range"] {
   margin-bottom: 6px;
 }
 
-/* Interactive Quiz */
 .quiz-options {
   display: flex;
   flex-direction: column;
@@ -320,7 +311,6 @@ input[type="range"] {
   color: #72efdd;
 }
 
-/* Summary & Sources */
 .divider {
   border: none;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
@@ -348,7 +338,6 @@ input[type="range"] {
   text-decoration: underline;
 }
 
-/* Footer */
 .island-footer {
   text-align: center;
   padding: 26px 20px;
@@ -358,7 +347,6 @@ input[type="range"] {
   font-size: 0.9rem;
 }
 
-/* Responsive Adjustments */
 @media (max-width: 720px) {
   .personal-grid,
   .tab-flex,
@@ -369,3 +357,4 @@ input[type="range"] {
   .island-hero h1 {
     font-size: 1.95rem;
   }
+}
