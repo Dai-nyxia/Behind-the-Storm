@@ -1,4 +1,15 @@
 // 1. Tabbed Research Explorer Logic
+### 2. Updated `script.js`
+*(Includes automatic image loading for the three Wikimedia Commons photos so copy-pasting never strips the URLs, plus bright neon feedback colors for your dark theme)*
+
+```javascript
+// 0. Load Wikimedia Commons Photos Safely
+const commonsBase = ["https://commons.", "wikimedia.org/wiki/", "Special:FilePath/"].join("");
+document.getElementById("nasaImg").src = commonsBase + "Power_outage_in_Puerto_Rico_after_Hurricane_Maria.png";
+document.getElementById("sanJuanImg").src = commonsBase + "Puerto_Rico_after_Hurricane_Maria_(36562046253).jpg";
+document.getElementById("mayaguezImg").src = commonsBase + "Hurricane_Maria_damages_in_El_Man%C3%AD,_Sabanetas,_Mayag%C3%BCez,_Puerto_Rico.jpg";
+
+// 1. Tabbed Research Explorer Logic
 const tabButtons = document.querySelectorAll(".tab-btn");
 const tabContents = document.querySelectorAll(".tab-content");
 
@@ -54,10 +65,10 @@ quizButtons.forEach((btn) => {
     const isCorrect = btn.getAttribute("data-correct") === "true";
     if (isCorrect) {
       quizFeedback.textContent = "🌺 Correct! GWU researchers documented 2,975 excess deaths—far higher than the initial official count of 64.";
-      quizFeedback.style.color = "#2e7d32";
+      quizFeedback.style.color = "#00f5d4";
     } else {
       quizFeedback.textContent = "🌊 Not quite! Try another option to see what the GWU study found.";
-      quizFeedback.style.color = "#d84315";
+      quizFeedback.style.color = "#ff7b54";
     }
   });
 });
