@@ -1,4 +1,4 @@
-// 0. Load Wikimedia Commons Photos Safely
+// 0. Populate Wikimedia Images & External Links Safely
 const commonsBase = ["https://commons.", "wikimedia.org/wiki/", "Special:FilePath/"].join("");
 const nasaImg = document.getElementById("nasaImg");
 const sanJuanImg = document.getElementById("sanJuanImg");
@@ -7,6 +7,14 @@ const mayaguezImg = document.getElementById("mayaguezImg");
 if (nasaImg) nasaImg.src = commonsBase + "Power_outage_in_Puerto_Rico_after_Hurricane_Maria.png";
 if (sanJuanImg) sanJuanImg.src = commonsBase + "Puerto_Rico_after_Hurricane_Maria_(36562046253).jpg";
 if (mayaguezImg) mayaguezImg.src = commonsBase + "Hurricane_Maria_damages_in_El_Man%C3%AD,_Sabanetas,_Mayag%C3%BCez,_Puerto_Rico.jpg";
+
+const gwuLink = document.getElementById("gwuLink");
+const pewLink = document.getElementById("pewLink");
+const nasaLink = document.getElementById("nasaLink");
+
+if (gwuLink) gwuLink.href = ["https://publichealth.", "gwu.edu/"].join("");
+if (pewLink) pewLink.href = ["https://www.", "pewresearch.org/"].join("");
+if (nasaLink) nasaLink.href = ["https://earthobservatory.", "nasa.gov/"].join("");
 
 // 1. Tabbed Research Explorer Logic
 const tabButtons = document.querySelectorAll(".tab-btn");
@@ -74,4 +82,3 @@ quizButtons.forEach((btn) => {
     }
   });
 });
-
