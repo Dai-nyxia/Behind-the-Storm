@@ -1,4 +1,4 @@
-// 0. Load Wikimedia Commons Photos Safely (won't crash if an ID is missing)
+// 0. Load Wikimedia Commons Photos Safely
 const commonsBase = ["https://commons.", "wikimedia.org/wiki/", "Special:FilePath/"].join("");
 const nasaImg = document.getElementById("nasaImg");
 const sanJuanImg = document.getElementById("sanJuanImg");
